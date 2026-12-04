@@ -3,10 +3,10 @@ permalink: /misc/
 author_profile: true
 ---
 
-<!-- 🏔️ The virtuous love the mountains. / 仁者乐山。
-=====
-* *The wise love the water; the virtuous love the mountains. (The Analects, Yongye)*
-* *<span style="font-size:0.93em">智者乐水，仁者乐山。——《论语 · 雍也》</span>* -->
+<!-- 🏔️ The virtuous love the mountains. / 仁者乐山。 -->
+<!-- ===== -->
+<!-- * *The wise love the water; the virtuous love the mountains. (The Analects, Yongye)* -->
+<!-- * *<span style="font-size:0.93em">智者乐水，仁者乐山。——《论语 · 雍也》</span>*  -->
 
 <!-- I firmly believe people should behave and act morally. If one cannot fully follow it, at least he should not forget it. -->
 
