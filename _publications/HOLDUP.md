@@ -6,8 +6,11 @@ category: conferences
 venue: 'the International Conference on Very Large Data Bases'
 venue_short: "VLDB '27"
 date: 2026-04-01
-status: 'To appear'
-pdf: 'https://arxiv.org/pdf/2604.02655'
+volume: '20'
+issue: '2'
+pages: '205–219'
+doi: 'https://doi.org/10.14778/3849423.3849434'
+pdf: 'https://dl.acm.org/doi/pdf/10.14778/3849423.3849434'
 code: 'https://github.com/YouranSun/HOLDUP'
 authors:
 - Youran Sun*

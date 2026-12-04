@@ -8,7 +8,6 @@ $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 $lighter-gray               : mix(#fff, $gray, 90%);
-$light-blue                 : mix(#fff, #52adc8, 85%);
 
 /* Color codes used for the site */
 $danger-color               : #ee5f5b;
@@ -47,7 +46,7 @@ $sidebar-screen-min-width   : 1024px;
     --global-thead-color                : #{$lighter-gray};
     --global-quote-text-color           : #52adc8;
     --global-quote-border-color         : #52adc8;
-    --global-quote-bg-color             : #{$light-blue};
+    --global-quote-bg-color             : rgba(82, 173, 200, 0.15);
 }
 
 .post-content blockquote,

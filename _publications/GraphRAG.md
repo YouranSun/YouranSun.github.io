@@ -10,7 +10,7 @@ volume: '18'
 issue: '13'
 pages: '5623–5637'
 doi: 'https://doi.org/10.14778/3773731.3773738'
-pdf: 'https://www.vldb.org/pvldb/vol18/p5623-zhou.pdf'
+pdf: 'https://dl.acm.org/doi/pdf/10.14778/3773731.3773738'
 code: 'https://github.com/JayLZhou/GraphRAG'
 award: '1.5K Github Stars!'
 authors:
