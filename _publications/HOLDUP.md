@@ -3,7 +3,7 @@ title: "Semantic Data Processing with Holistic Data Understanding"
 collection: publications
 category: conferences
 # permalink: /publications/
-venue: 'the International Conference on Very Large Data Bases'
+venue: 'Proceedings of the VLDB Endowment'
 venue_short: "VLDB '27"
 date: 2026-04-01
 volume: '20'
