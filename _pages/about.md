@@ -23,7 +23,7 @@ Prior to this, I also had rich experience in <strong>graph data management</stro
 <p lang="zh">本科期间，我持续在这些地方学习数据库领域的不同课题：</p>
 
 <ul>
-  <li lang="en">(2026.6 – now) I'm having a research intern in <strong>Tsinghua University</strong> Database Group, supervised by <strong><a href="https://dbgroup.cs.tsinghua.edu.cn/ligl/">Prof. Guoliang Li</a></strong> and <a href="https://sunji.greatji.com/">Prof. Ji Sun</a>.</li>
+  <li lang="en">(2026.6 – now) I'm having a research internship in <strong>Tsinghua University</strong> Database Group, supervised by <strong><a href="https://dbgroup.cs.tsinghua.edu.cn/ligl/">Prof. Guoliang Li</a></strong> and <a href="https://sunji.greatji.com/">Prof. Ji Sun</a>.</li>
   <li lang="zh">（2026.6 至今）我正在<strong>清华大学</strong>数据库组进行科研实习，由<strong><a href="https://dbgroup.cs.tsinghua.edu.cn/ligl/">李国良教授</a></strong>指导，并跟随<a href="https://sunji.greatji.com/">孙佶教授</a>学习。</li>
   <li lang="en">(2026.1 – 2026.5) I visited <strong>UC Berkeley</strong>, where I am privileged to learn a lot from <strong><a href="https://people.eecs.berkeley.edu/~adityagp/">Prof. Aditya Parameswaran</a></strong> and gained a both enjoyable and rewarding collaboration with <a href="https://szeighami.github.io/">Dr. Sepanta Zeighami</a> in the <a href="https://epic.berkeley.edu/">EPIC Data lab</a>.</li>
   <li lang="zh">（2026.1 – 2026.5）我在<strong>加州大学伯克利分校</strong>进行了一学期的交流。我有幸在 <a href="https://epic.berkeley.edu/">EPIC Data Lab</a> 受到了 <strong><a href="https://people.eecs.berkeley.edu/~adityagp/">Aditya Parameswaran 教授</a></strong>的许多教导，并与 <a href="https://szeighami.github.io/">Sepanta Zeighami 博士</a>开展了极其愉快和充满收获的合作。</li>
