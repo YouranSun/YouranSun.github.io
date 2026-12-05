@@ -10,7 +10,7 @@ redirect_from:
 <p lang="en">I'm a senior undergraduate at The Chinese University of Hong Kong, Shenzhen, double majoring in <em>Computer Science and Engineering</em> and <em>Interdisciplinary Data Analytics</em>.</p>
 <p lang="zh">我目前是香港中文大学（深圳）计算机科学与技术及跨学科数据分析双主修专业的大四学生。</p>
 
-<p lang="en">My recent research has focused on <strong>data agents</strong> and <strong>LLM-powered data processing</strong>. The broader questions I've been thinking about are around building agentic data systems for hard data tasks, including: (1) what roles agents could play in data management workflows and as components of database systems; (2) how databases should interact with agents to better support them; and (3) how such systems work can achieve efficiency and reliability.
+<p lang="en">My recent research has focused on <strong>data agents</strong> and <strong>LLM-powered data processing</strong>. The broader questions I've been thinking about are around building agentic data systems for hard data tasks, including: (1) what roles agents could play in data management workflows and as components of database systems; (2) how databases should interact with agents to better support them; and (3) how such systems can achieve efficiency and reliability.
 Prior to this, I also had rich experience in <strong>graph data management</strong>.</p>
 <p lang="zh">我最近的研究主要集中在<strong>数据智能体（data agents）</strong>和<strong>大语言模型驱动的数据处理</strong>。我也思考一系列关于构建面向复杂数据任务的智能体式数据系统（agentic data systems）的问题，包括：（1）智能体（agent）在数据管理流程中，及作为数据库系统组件时，能够扮演什么角色；（2）数据库如何与智能体交互，以更好地支持它们；（3）如何让此类系统高效、可靠地运行。在这之前，我在<strong>图数据管理</strong>领域也积累了丰富的经验。</p>
 
