@@ -47,7 +47,7 @@ author_profile: true
   <li lang="zh">🥈<strong>银牌</strong> – <a href="https://www.noi.cn/upload/resources/file/2021/08/23/165993.html">全国信息学奥林匹克竞赛夏令营（NOI D 类）</a>，2021年7月</li>
 </ul>
 
-<h1><span lang="en">My time with the team</span><span lang="zh">我和程序设计竞赛队</span></h1>
+<h1><span lang="en">My Time with the Team</span><span lang="zh">我和程序设计竞赛队</span></h1>
 
 <blockquote lang="en">You may check the Chinese version of this part for additional personal reflections.</blockquote>
 <blockquote lang="zh">以下部分包含非常私人的内容，这些内容不代表任何我所属的组织的观点。</blockquote>
